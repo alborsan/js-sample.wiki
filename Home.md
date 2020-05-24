@@ -1,5 +1,6 @@
+Welcome to One Button App
 
+The First One Button App uses Richard Feynman idea that everyone can learn how to use counting to measure one minute interval. 
+![](https://photos.app.goo.gl/RfKDk39sDhpFs8Zz5)
 
-1. First One Button App uses ![mmmm](https://photos.google.com/photo/AF1QipMCa1YwsY8-Nq4-dRjPvJ8dS3JiEVx4-5sbxmhz)
-
-Uses [EasyTimer](https://github.com/albert-gonzalez/easytimer.js)
+Uses [EasyTimer -- https://github.com/albert-gonzalez/easytimer.js](https://github.com/albert-gonzalez/easytimer.js)
